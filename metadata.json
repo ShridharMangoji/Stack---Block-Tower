@@ -1,0 +1,6 @@
+{
+  "name": "Stack - Block Tower",
+  "description": "Colorful 3D arcade block-stacking game with Classic, Endless, and 24 Level modes, combos, cosmetic shop, and daily rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
